@@ -4,11 +4,11 @@ As an AI model, Evolla has the following limitations:
 
 ## **Virus proteins**
 
-Due to biosafety concerns, the virus proteins were rejected for inclusion in databases such as AlphaFoldDB. We followed their guidelines and excluded all viral proteins from the training data. As a result, Evolla performs very poorly in predicting viral proteins.
+Due to biosafety concerns, the virus proteins were rejected for inclusion in databases such as AlphaFoldDB. We followed their guidelines and excluded all viral proteins from the training data. As a result, Evolla doesn't support virus proteins.
 
-## **De novo designed proteins**
+## **Some de novo designed proteins**
 
-Evolla's training exclusively on evolutionarily conserved natural proteins imposes inherent limitations in analyzing de novo designed proteins. De novo proteins often adopt non-natural structural topologies, which deviate from the structural and sequence patterns embedded in Evolla's training framework. Consequently, the model's performance may substantially degrade when applied to rationally designed protein architectures.
+Evolla's training exclusively on evolutionarily conserved natural proteins imposes inherent limitations in analyzing de novo designed proteins. Some de novo proteins adopt non-natural structural topologies, which deviate from the structural and sequence patterns embedded in Evolla's training framework. Consequently, the model's performance may degrade when applied to those proteins.
 
 ## **The mutations of original proteins with different functions**
 
@@ -31,7 +31,7 @@ However, users can specify individual chains within structural models to enable 
 
 As a generative model, Evolla inherently exhibits hallucination risks common to its architecture, a limitation particularly pronounced in biological identifier assignment. For instance, while it may accurately describe a protein's core functionality or catalytic activity, it sometimes generates erroneous gene symbols or misassigns EC numbers. These discrepancies arise from the weak correlation between biochemical functional knowledge and standardized symbolic identifiers (gene aliases, EC classes) in its training paradigm, where contextual understanding of mechanistic processes does not ensure accurate nomenclature mapping.
 
-# What is the `Foldseek`? Why there's `#` in the foldseek sequence?
+# What is the `Foldseek`? Why there are `#`s in the foldseek sequence?
 
 [Foldseek](https://www.biorxiv.org/content/10.1101/2022.02.07.479398.abstract) employs a vector-quantized variational autoencoder (VQ-VAE) to compress protein tertiary structures into tokenized 1D sequences, enabling efficient 3D structural retrieval.
 
