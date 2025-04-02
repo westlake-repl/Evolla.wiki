@@ -16,6 +16,8 @@ Consequently, while Evolla can readily classify a protein (e.g., by identifying 
 
 Like AlphaFold2, Evolla cannot be used directly on protein complexes, but users can specify individual chains for partial analysis. For example, if you are targeting a protein complex with two chains (named A and B), you can specify the chain name in the demo interface. The default chain selection is "A"
 
+While Evolla was not explicitly trained on complex or protein–protein interaction data, it is still capable of answering questions related to protein complexes and molecular interactions.
+
 ## **Accurately tell identifiers**
 
 As a generative model (e.g., ChatGPT), Evolla also suffers from some hallucination problems. For example, while it can accurately describe the core function or catalytic activity of a protein or enzyme, it sometimes generates incorrect enzyme EC numbers. These discrepancies stem from the weak correlation between biochemical functional knowledge and standardized symbol identifiers (gene aliases, EC classes) in its training paradigm.
