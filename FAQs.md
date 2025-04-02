@@ -16,7 +16,7 @@ Consequently, while Evolla can readily classify a protein (e.g., by identifying 
 
 Like AlphaFold2, Evolla cannot be used directly on protein complexes, but users can specify individual chains for partial analysis. For example, if you are targeting a protein complex with two chains (named A and B), you can specify the chain name in the demo interface. The default chain selection is "A"
 
-While Evolla was not explicitly trained on complex or protein–protein interaction data, it is still capable of answering questions related to protein complexes and molecular interactions.
+While Evolla was not explicitly trained on complex or protein–molecular interaction data, it is still capable of answering some questions related to protein/molecular interactions.
 
 ## **Accurately tell identifiers**
 
