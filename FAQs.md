@@ -43,7 +43,7 @@ Both versions are accessible in our demo interface to facilitate side-by-side va
 
 # Is there any batch prediction support?
 
-While Evolla supports batch processing for high-throughput predictions, this feature is currently unavailable on the public demo interface. The primary reason is that if many users submit batch predictions simultaneously, others will experience extended waiting times, as the system is deployed on only a limited number of GPU servers due to cost constraints. 
+While Evolla supports batch processing for high-throughput predictions, this feature is currently unavailable on the public demo interface. The primary reason is that if many users submit batch predictions simultaneously, others will experience extended waiting times, as the system is deployed on only a limited number of GPU servers due to cost constraints.  But you download its model checkpoint from Huggingface and deploy it on your local server, see [github](https://github.com/westlake-repl/Evolla) 
 
 # Could I employ Evolla on my own server?
 
