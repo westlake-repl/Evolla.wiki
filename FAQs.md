@@ -14,7 +14,7 @@ Consequently, while Evolla can readily classify a protein (e.g., by identifying 
 
 ## **Protein with very bad structures**
 
-Protein structure is a key feature for inferring its function. If your structure is very bad (e.g. including too many "#", which means plDDT < 70), then Evolla may not give very accurate function prediction.
+Protein structure is a key feature for Evolla-10B to infer protein function. If your structure is very bad (e.g. including a large portion of "#", which means plDDT < 70), then Evolla may not give very accurate function prediction.
 
 ## **Protein complex**
 
