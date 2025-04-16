@@ -4,7 +4,7 @@ As an AI model, Evolla has the following limitations:
 
 ## **Some de novo designed proteins**
 
-Evolla's training exclusively on natural proteins sourced from the UniProt database imposes inherent limitations in analyzing de novo designed proteins. Some de novo proteins adopt non-natural structural topologies that deviate from the structural and sequence patterns embedded in Evolla's training framework. Consequently, the model's prediction may be not very reliable when applied to certain de novo designed proteins.
+Evolla's training exclusively on natural proteins sourced from the UniProt database imposes inherent limitations in analyzing de novo designed proteins. Some de novo proteins adopt non-natural structural topologies that deviate from the structural and sequence patterns embedded in Evolla's training framework. Consequently, the model's prediction may be not very reliable when applied to certain (e.g. small) de novo designed proteins.
 
 
 ## **Mutation-level protein functions**
