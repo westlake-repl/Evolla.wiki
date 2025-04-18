@@ -37,6 +37,10 @@ In AlphaFold-predicted structures, the `b-factor` column is replaced with a `pLD
 
 Since `b-factor` formats vary across prediction tools, users encountering sequences fully masked as `#` and poor results should verify the `b-factor` column in the submitted file. We also provide an alternative called `Experimental structure`. For experimental structures, masking is disabled to preserve native structural integrity.
 
+# Does Evolla support proteins of arbitrary length?
+
+Given the limitations of GPU memory, all proteins are truncated to a length of 1024 amino acids from the left end during processing. We believe that 1024 amino acids should be sufficient for the majority of proteins. However, if the input protein exceeds this length, the results may not be fully accurate. We are actively exploring solutions to address this limitation in future updates.
+
 # What is the difference between `Evolla-10B` and `Evolla-10B-DPO`?
 
 Evolla integrates [DPO](https://arxiv.org/abs/2305.18290) (Direct Preference Optimization), an alignment technique that refines model behavior via preference pairs, to enhance functional prediction reliability. We provide two distinct model variants for user evaluation:
