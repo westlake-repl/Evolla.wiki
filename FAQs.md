@@ -39,7 +39,7 @@ Since `b-factor` formats vary across prediction tools, users encountering sequen
 
 # Does Evolla support proteins of arbitrary length?
 
-Given the limitations of GPU memory, all proteins are truncated to a length of 1024 amino acids from the left end during processing. We believe that 1024 amino acids should be sufficient for the majority of proteins. However, if the input protein exceeds this length, the results may not be fully accurate. We are actively exploring solutions to address this limitation in future updates.
+Due to GPU memory limitations, like many other protein language models (PLMs), all proteins are truncated to a length of 1024 amino acids (AA) starting from the first amino acid (AA). Therefore, prediction results may not be very reliable for proteins longer than this, especially for proteins much longer than 1024 AA. In future releases, we plan to develop a version of Evolla that can handle sequences longer than 2048 AA.
 
 # What is the difference between `Evolla-10B` and `Evolla-10B-DPO`?
 
