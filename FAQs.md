@@ -13,9 +13,9 @@ The structural data used to train Evolla are generated using AlphaFold2. However
 
 Consequently, while Evolla can readily classify a protein (e.g., by identifying it as a fluorescent protein), it is less effective at providing precise quantitative assessments of functional properties that may be affected by single-site mutations. For instance, although it can determine that a protein belongs to the fluorescent protein class, it cannot accurately predict changes in specific properties such as the exact fluorescence emission wavelength, which may be influenced by alterations in individual amino acids.
 
-## **Protein with very bad structures**
+## **Protein with very unreliable structures**
 
-Protein structure is a key feature for Evolla-10B to infer protein function. If your structure is very bad (e.g. including a large portion (e.g. >50%) of "#", which means plDDT < 70), then Evolla may not give very accurate function prediction. Note that, Evolla-80B can predict solely based protein sequences, however, when providing reliable protein structures, it often performs better.
+Protein structure is a key feature for Evolla-10B to infer protein function. If your structure is very unreliable (e.g. including a large portion (e.g. >50%) of "#", which means plDDT < 70), then Evolla may not give very accurate function prediction. Note that, Evolla-80B can predict solely based protein sequences, however, when providing reliable protein structures, it often performs better.
 
 ## **Protein complex**
 
