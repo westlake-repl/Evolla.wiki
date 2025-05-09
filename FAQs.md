@@ -23,9 +23,11 @@ Like AlphaFold2, Evolla cannot be used directly on protein complexes, but users 
 
 While Evolla was not explicitly trained on complex or protein–molecular interaction data, it is still capable of answering some questions related to protein/molecular interactions.
 
-## **Accurately tell identifiers**
+## **Accurately identifying identifiers and numerical values**
 
-As a generative model (e.g., ChatGPT), Evolla also suffers from some hallucination problems. For example, while it can accurately describe the core function or catalytic activity of a protein or enzyme, it sometimes generates incorrect enzyme EC numbers. These discrepancies stem from the weak correlation between biochemical functional knowledge and standardized symbol identifiers (gene aliases, EC classes) in its training paradigm.
+As a generative model (e.g., ChatGPT), Evolla also suffers from some hallucination problems. For instance, while it can effectively describe the core functions or catalytic activities of proteins and enzymes, it may occasionally generate incorrect enzyme EC numbers. These inaccuracies arise from the weak correlation between biochemical functional knowledge and standardized identifiers (e.g., gene aliases, EC classes) in its training process.
+
+To mitigate this, we recommend users focus on qualitative questions rather than quantitative values.
 
 # What is the `Foldseek`? Why there are `#`s in the foldseek sequence?
 
